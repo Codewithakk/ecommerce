@@ -12,7 +12,7 @@
   "author": "codewithakk",
   "license": "ISC",
   "dependencies": {
-    "bcrypt": "^5.1.1",
+    "bcrypt": "^6.0.0",
     "colors": "^1.4.0",
     "compression": "^1.7.4",
     "cookie-parser": "^1.4.6",
